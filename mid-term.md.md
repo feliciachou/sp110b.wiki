@@ -9,9 +9,11 @@ Ruby is an interpreted, high-level, general-purpose programming language which s
 Ruby on Rails gives web developers everything they need to build a web application. Rails uses conventions that define the structure of every Rails app, so developers can spend less time configuring their projects. It has code generators that will generate parts of your application with a simple command, so developers write less code.
 
 * Static site generation
+
 A static site generator still uses code, but it generates all the pages for a website at one time. Those pages are then deployed to a server, and when you visit a URL, you are served a static HTML file. Web sites built with static site generators are fast, efficient, secure, and easy to deploy. They're also useful for sites where content doesn't change frequently.
 
 * DevOps and automation
+
 Ruby is widely used for DevOps, automation, and website deployment. Heroku is a popular web app deployment platform that makes launching apps quick and easy, even for users who are unfamiliar with DevOps. Startups flocked to Heroku when it was first introduced because it allowed small teams to test, deploy, and stage their applications without a dedicated DevOps engineer. Now Heroku supports multiple languages, but originally it only supported Ruby.
 
 Vagrant is a tool for managing virtual machines from command line. It allows developers to code and run projects developed for a specific operating system run on any operating system. For example, a developer can build services made to run on Linux on their Mac or Windows laptop and be sure that it will run correctly when deployed. Vagrant is written in Ruby, and Vagrant development environments must be configured with Ruby.
@@ -19,12 +21,15 @@ Vagrant is a tool for managing virtual machines from command line. It allows dev
 Chef and Puppet are tools that DevOps engineers use to automate and manage the configuration of web applications and servers. Using Chef or Puppet, engineers can define application environments with a simple configuration file and then use that configuration to launch instances of the application without any manual steps on any platform.
 
 * Web servers
+
 You can also use Ruby to build web servers. Passenger, Unicorn, and Puma are web servers written in Ruby. They process raw incoming HTTP requests, send them to correct backend web applications, and then handle the HTTP response sent back from the application. Ruby web application servers work hand in hand with web development frameworks written in Ruby.
 
-D* ata processing
+* Data processing
+
 Ruby is also a great language for data processing, cleaning, and filtering. Ruby's built-in map, reduce, and select functions are powerful tools used to solve many data processing problems.
 
 * Web scraping and crawling
+
 Ruby has a wide variety of packages available that make extracting data from web pages a breeze. Ruby libraries like Vessel are used to crawl and download web pages. Nokogiri, another popular Ruby library, is then used to parse the HTML from the pages that have been crawled to extract specific parts of the page in a structured way to make it useable for data analysis.
 
 ######Features of Ruby
