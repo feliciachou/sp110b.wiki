@@ -17,3 +17,5 @@ BEGIN {
    puts "Initializing Ruby Program"
 }
 ```
+Result :
+![image](https://user-images.githubusercontent.com/79677946/173887246-01f1da82-0489-4167-ab5c-fdd10fef1c4f.png)
