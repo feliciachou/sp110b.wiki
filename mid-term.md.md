@@ -117,6 +117,9 @@ array.each_index {|index| puts "#{index}: #{array[index]}" }
 References:
 
 https://www.codecademy.com/resources/blog/what-is-ruby-used-for/
+
 https://en.wikipedia.org/wiki/Ruby_(programming_language)#Syntax
-https://www.tutorialspoint.com/ruby/index.html
+
+https://www.tutorialspoint.com/ruby/index.htm
+
 https://www.javatpoint.com/ruby-features
