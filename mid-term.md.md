@@ -80,3 +80,35 @@ Result :
 
 ![image](https://user-images.githubusercontent.com/79677946/173887604-3e5a573a-32b1-4fd0-9893-f6b8b87ec9cc.png)
 
+```
+array = [1, 'hi', 3.14]
+array.each {|item| puts item }
+# prints:
+# 1
+# 'hi'
+# 3.14
+
+array.each_index {|index| puts "#{index}: #{array[index]}" }
+# prints:
+# 0: 1
+# 1: 'hi'
+# 2: 3.14
+
+# The following uses a (a..b) Range
+(3..6).each {|num| puts num }
+# prints:
+# 3
+# 4
+# 5
+# 6
+
+# The following uses a (a...b) Range
+(3...6).each {|num| puts num }
+# prints:
+# 3
+# 4
+# 5
+```
+![Screenshot 2022-06-16 020218](https://user-images.githubusercontent.com/79677946/173894908-4d7802ef-e8e3-402e-939f-7a822a067f19.png)
+
+
