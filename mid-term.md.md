@@ -32,7 +32,7 @@ Ruby is also a great language for data processing, cleaning, and filtering. Ruby
 
 Ruby has a wide variety of packages available that make extracting data from web pages a breeze. Ruby libraries like Vessel are used to crawl and download web pages. Nokogiri, another popular Ruby library, is then used to parse the HTML from the pages that have been crawled to extract specific parts of the page in a structured way to make it useable for data analysis.
 
-######Features of Ruby
+### Features of Ruby
 * Open-source and freely available on the Web, but it is subject to a license.
 * General-purpose is to interpreted programming language.
 * Case-sensitive language. Lowercase letters and uppercase letters are different.
