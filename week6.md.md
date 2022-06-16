@@ -10,6 +10,10 @@ The JVM reference implementation is developed by the OpenJDK project as open sou
 * An implementation Its implementation is known as JRE (Java Runtime Environment).
 * Runtime Instance Whenever you write java command on the command prompt to run the java class, an instance of JVM is created.
 
+References :
+https://en.wikipedia.org/wiki/Java_virtual_machine
+https://www.javatpoint.com/jvm-java-virtual-machine
+
 
 The JVM performs following operation:
 
