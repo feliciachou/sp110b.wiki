@@ -15,3 +15,6 @@
 * ### [week15&16](week15&16.md)
 * ### [week17](week17.md)
 * ### [mid-term](mid-term.md)
+* ### [homework1](hw1.md)
+* ### [homework2](hw2.md)
+* ### [homework3](hw3.md)
