@@ -14,6 +14,7 @@ D:\install\FreedomStudio-2020-06-3-win64\SiFive\riscv-qemu-4.2.0-2020.04.0\bin
 And you should start your git-bash to build the project. (It works for me in vscode bash terminal)
 
 Build a minimal multi-tasking OS kernel for RISC-V from scratch:
+
 [01-HelloOs](https://github.com/cccriscv/mini-riscv-os/blob/master/01-HelloOs)
 Enable UART to print trivial greetings
 
