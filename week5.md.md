@@ -8,6 +8,12 @@ Two types of virtual machine :
 
 * A system virtual machine is fully virtualized to substitute for a physical machine. A system platform supports the sharing of a host computer’s physical resources between multiple virtual machines, each running its own copy of the operating system. This virtualization process relies on a hypervisor, which can run on bare hardware, such as VMware ESXi, or on top of an operating system.  
 
+
+References :
+https://en.wikipedia.org/wiki/Virtual_machine
+https://www.vmware.com/topics/glossary/content/virtual-machine.html
+https://www.tutorialspoint.com/compiler_design/compiler_design_intermediate_code_generations.htm#:~:text=Intermediate%20code%20generator%20receives%20input,to%20be%20machine%20independent%20code.
+
 ### What are virtual machines used for?
 Virtual machines (VMs) allow a business to run an operating system that behaves like a completely separate computer in an app window on a desktop. VMs may be deployed to accommodate different levels of processing power needs, to run software that requires a different operating system, or to test applications in a safe, sandboxed environment.  
  
