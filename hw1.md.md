@@ -1,4 +1,4 @@
-```
+``` c
 #include <assert.h>
 #include "compiler.h"
 
@@ -83,7 +83,7 @@ void parse() {
 ```
 Result : 
 
-```
+``` c
 ============ parse =============
 t0 = 0
 s = t0
