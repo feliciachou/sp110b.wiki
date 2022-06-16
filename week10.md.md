@@ -76,5 +76,41 @@ x1(y);
 console.log(x1(x2(y)).val); // 5
 ```
 
+## The Clojure Programming Language
+Clojure is a dynamic, general-purpose programming language, combining the approachability and interactive development of a scripting language with an efficient and robust infrastructure for multithreaded programming. Clojure is a compiled language, yet remains completely dynamic – every feature supported by Clojure is supported at runtime. Clojure provides easy access to the Java frameworks, with optional type hints and type inference, to ensure that calls to Java can avoid reflection.
+
+Clojure is a dialect of Lisp, and shares with Lisp the code-as-data philosophy and a powerful macro system. Clojure is predominantly a functional programming language, and features a rich set of immutable, persistent data structures. When mutable state is needed, Clojure offers a software transactional memory system and reactive Agent system that ensure clean, correct, multithreaded designs.
+## Haskell
+Haskell is a general-purpose, statically-typed, purely functional programming language with type inference and lazy evaluation. Designed for teaching, research and industrial applications, Haskell has pioneered a number of programming language features such as type classes, which enable type-safe operator overloading. Haskell's main implementation is the Glasgow Haskell Compiler (GHC).
+```
+-- [[Type signature|Type annotation]] (optional, same for each implementation)
+factorial :: (Integral a) => a -> a
+
+-- Using recursion (with the "ifthenelse" expression)
+factorial n = if n < 2
+              then 1
+              else n * factorial (n - 1)
+
+-- Using recursion (with pattern matching)
+factorial 0 = 1
+factorial n = n * factorial (n - 1)
+
+-- Using recursion (with guards)
+factorial n
+   | n < 2     = 1
+   | otherwise = n * factorial (n - 1)
+
+-- Using a list and the "product" function
+factorial n = product [1..n]
+
+-- Using fold (implements "product")
+factorial n = foldl (*) 1 [1..n]
+
+-- Point-free style
+factorial = foldr (*) 1 . enumFromTo 1
+```
+
 References :
 https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0#:~:text=Functional%20programming%20(often%20abbreviated%20FP,state%20flows%20through%20pure%20functions.
+https://clojure.org/
+https://en.wikipedia.org/wiki/Haskell
