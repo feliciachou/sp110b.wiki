@@ -40,12 +40,12 @@ Tarski developed the theory to give an inductive definition of truth as follows.
 
 For a language L containing ¬ ("not"), ∧ ("and"), ∨ ("or"), ∀ ("for all"), and ∃ ("there exists"), Tarski's inductive definition of truth looks like this:
 
-(1) A primitive statement "A" is true if, and only if, A.
-(2) "¬A" is true if, and only if, "A" is not true.
-(3) "A∧B" is true if, and only if, "A" is true and "B" is true.
-(4) "A∨B" is true if, and only if, "A" is true or "B" is true or ("A" is true and "B" is true).
-(5) "∀x(Fx)" is true if, and only if, for all objects x; "Fx" is true.
-(6) "∃x(Fx)" is true if, and only if, there is an object x for which "Fx" is true.
+1. A primitive statement "A" is true if, and only if, A.
+2. "¬A" is true if, and only if, "A" is not true.
+3. "A∧B" is true if, and only if, "A" is true and "B" is true.
+4. "A∨B" is true if, and only if, "A" is true or "B" is true or ("A" is true and "B" is true).
+5. "∀x(Fx)" is true if, and only if, for all objects x; "Fx" is true.
+6. "∃x(Fx)" is true if, and only if, there is an object x for which "Fx" is true.
 
 These explain how the truth conditions of complex sentences (built up from connectives and quantifiers) can be reduced to the truth conditions of their constituents. The simplest constituents are atomic sentences. A contemporary semantic definition of truth would define truth for the atomic sentences as follows:
 
