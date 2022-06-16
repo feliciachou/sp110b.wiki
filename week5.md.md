@@ -53,15 +53,17 @@ A three-address code has at most three address locations to calculate the expres
 * Quadruples
 Each instruction in quadruples presentation is divided into four fields: operator, arg1, arg2, and result. The above example is represented below in quadruples format:
 
-|Op |arg1| arg2| result|
-|* |c| d| r1|
-|+| b| r1| r2|
-|+ |r2| r1| r3|
-|= |r3| a| |
+| Op | arg1 | arg2 | result|
+|----|----|----|----|
+| * | c | d | r1 |
+| + | b | r1 | r2 |
+| + | r2 | r1 | r3 |
+| = | r3 | a |  |
 * Triples
 Each instruction in triples presentation has three fields : op, arg1, and arg2. The results of respective sub-expressions are denoted by the position of expression. Triples represent similarity with DAG and syntax tree. They are equivalent to DAG while representing expressions.
 
 | Op | arg1 | arg2 |
+|----|----|----|
 | * | c | d |
 | + | b | (0) |
 | + | (1) | (0) |
