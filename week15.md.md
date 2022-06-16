@@ -50,11 +50,10 @@ make
 make qemu
 ```
 
-###　Licensing
+### Licensing
 
-```
 mini-riscv-os is freely redistributable under the two-clause BSD License. Use of this source code is governed by a BSD-style license that can be found in the LICENSE file.
-```
+
 References :
 https://www.cakeresume.com/portfolios/mini-riscv-os?locale=en
 https://bytemeta.vip/index.php/repo/cccriscv/mini-riscv-os
