@@ -61,11 +61,11 @@ Each instruction in quadruples presentation is divided into four fields: operato
 * Triples
 Each instruction in triples presentation has three fields : op, arg1, and arg2. The results of respective sub-expressions are denoted by the position of expression. Triples represent similarity with DAG and syntax tree. They are equivalent to DAG while representing expressions.
 
-|Op |arg1 |arg2|
-|*| c |d|
-|+| b|(0)|
-|+ |(1) |(0)|
-|= |(2)| |
+| Op | arg1 | arg2 |
+| * | c | d |
+| + | b | (0) |
+| + | (1) | (0) |
+| = | (2) |  |
 Triples face the problem of code immovability while optimization, as the results are positional and changing the order or position of an expression may cause problems.
 
 Indirect Triples
