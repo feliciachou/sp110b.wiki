@@ -71,21 +71,26 @@ The main steps in the producer program above can be summarized as follows:
 * The program declares a variable of type struct flock, which represents a lock, and initializes the structure's five fields. The first initialization:
 ```
 lock.l_type = F_WRLCK; /* exclusive lock */
-``
+```
+
 makes the lock an exclusive (read-write) rather than a shared (read-only) lock. If the producer gains the lock, then no other process will be able to write or read the file until the producer releases the lock, either explicitly with the appropriate call to fcntl or implicitly by closing the file. (When the process terminates, any opened files would be closed automatically, thereby releasing the lock.)
 
 * The program then initializes the remaining fields. The chief effect is that the entire file is to be locked. However, the locking API allows only designated bytes to be locked. For example, if the file contains multiple text records, then a single record ( or even part of a record) could be locked and the rest left unlocked.
 The first call to fcntl:
+
 ```
 if (fcntl(fd, F_SETLK, &lock) < 0)
 ```
+
 tries to lock the file exclusively, checking whether the call succeeded. In general, the fcntl function returns -1 (hence, less than zero) to indicate failure. The second argument F_SETLK means that the call to fcntl does not block: the function returns immediately, either granting the lock or indicating failure. If the flag F_SETLKW (the W at the end is for wait) were used instead, the call to fcntl would block until gaining the lock was possible. In the calls to fcntl, the first argument fd is the file descriptor, the second argument specifies the action to be taken (in this case, F_SETLK for setting the lock), and the third argument is the address of the lock structure (in this case, &lock).
 
 If the producer gains the lock, the program writes two text records to the file.
 After writing to the file, the producer changes the lock structure's l_type field to the unlock value:
+
 ```
 lock.l_type = F_UNLCK;
 ```
+
 and calls fcntl to perform the unlocking operation. The program finishes up by closing the file and exiting.
 
 
