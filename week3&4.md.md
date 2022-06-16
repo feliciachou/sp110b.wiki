@@ -54,3 +54,15 @@ Tarski himself defined truth for atomic sentences in a variant way that does not
 
 ### Kripke's theory of truth
 Kripke's theory of truth (Saul Kripke 1975) is based on partial logic (a logic of partially defined truth predicates instead of Tarski's logic of totally defined truth predicates) with the strong Kleene evaluation scheme.
+
+## Backus normal form (BNF) 
+A metasyntax notation for context-free grammars, often used to describe the syntax of languages used in computing, such as computer programming languages, document formats, instruction sets and communication protocols. They are applied wherever exact descriptions of languages are needed: for instance, in official language specifications, in manuals, and in textbooks on programming language theory.
+![image](https://user-images.githubusercontent.com/79677946/173980213-760e75a5-5798-4c40-81b0-75c799d126c6.png)
+
+References :
+https://www.programiz.com/article/difference-compiler-interpreter
+https://en.wikipedia.org/wiki/Interpreter_(computing)
+https://www.techtarget.com/whatis/definition/compiler#:~:text=A%20compiler%20is%20a%20special,as%20Java%20or%20C%2B%2B.
+https://en.wikipedia.org/wiki/Universal_grammar
+https://www.wikiwand.com/en/Semantic_theory_of_truth#/google_vignette
+https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form
